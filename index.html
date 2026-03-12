@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aero Academy Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top-bar">
+        <div>
+          <h1>Aero Academy Simulator</h1>
+          <p>Answer aviation questions to unlock better aircraft.</p>
+        </div>
+        <div class="stats">
+          <div><span id="score">0</span> pts</div>
+          <div>Streak: <span id="streak">0</span></div>
+          <div>Unlocked: <span id="unlocked-count">1</span>/<span id="total-planes">4</span></div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="flight-panel card">
+          <h2>Flight Deck</h2>
+          <div class="plane-display" id="plane-display">
+            <div class="plane-emoji" id="plane-emoji">🛩️</div>
+            <h3 id="plane-name">Piper Cub (Starter)</h3>
+            <p id="plane-description">A forgiving trainer to begin your aviation journey.</p>
+            <div class="progress-wrap">
+              <label for="unlock-progress">Progress to next unlock</label>
+              <progress id="unlock-progress" max="100" value="0"></progress>
+              <p id="progress-text">0 / 80 points to unlock Cessna 172</p>
+            </div>
+          </div>
+
+          <div class="runway">
+            <div id="runway-plane">🛩️</div>
+          </div>
+        </section>
+
+        <section class="quiz-panel card">
+          <h2>Aviation Quiz Challenge</h2>
+          <p class="hint" id="question-meta">Question 1</p>
+          <h3 id="question-text">Loading question...</h3>
+          <div id="answers" class="answers"></div>
+
+          <div class="feedback" id="feedback"></div>
+
+          <div class="controls">
+            <button id="next-btn" disabled>Next Question</button>
+            <button id="restart-btn" class="ghost">Restart Session</button>
+          </div>
+        </section>
+
+        <section class="hangar card">
+          <h2>Unlockable Fleet</h2>
+          <ul id="plane-list"></ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
